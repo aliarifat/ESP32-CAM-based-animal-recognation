@@ -104,7 +104,7 @@ This system is designed for lightweight, real-time animal recognition using embe
 ## 💻 Project Files
 
 - `esp32_cam_basic.ino` → ESP32-CAM firmware  
-- `animal_recognition.py` → Python detection script  
+- `animal.py` → Python detection script  
 
 ---
 
